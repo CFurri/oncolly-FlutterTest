@@ -1,0 +1,12 @@
+# Build Runner Configuration for Freezed and Riverpod
+
+build_runner:
+  builders:
+    freezed:
+      options:
+        # Generates toString, == and hashCode automatically
+        equal: true
+        # Generates copyWith method
+        copy_with: true
+        # Generates JSON serialization
+        json_serializable: true
